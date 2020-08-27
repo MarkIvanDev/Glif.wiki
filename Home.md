@@ -11,7 +11,7 @@ More than just a modern Character Map. Glif shows fonts from your local system a
 If you have some suggestions for online font sources that you want to be integrated with Glif, just submit an issue here. It would extremely help if you already know a .NET API that can be used for that.
 
 ## Dev Tools
-+ [Character Properties](./Character Properties)
++ [Character Properties](./Character-Properties)
 + [Font Metrics](./Font-Metrics)
 + Text Blocks
 + Font Icons
